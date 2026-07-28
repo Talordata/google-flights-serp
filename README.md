@@ -1,8 +1,8 @@
-# TalorData Google Flights SERP Client
+# TalorData Google Flights SERP API for Python
 
 [![TalorData Google Flights SERP API](TalorData%20Google%20Flights%20SERP.png)](https://talordata.com/?campaignid=hiy46bmdwF990Hqs&utm_source=Github29&utm_term=Github29)
 
-[TalorData](https://talordata.com/?campaignid=hiy46bmdwF990Hqs&utm_source=Github29&utm_term=Github29) SERP API helps you collect public data from Google Flights, such as flight prices, airlines, departure and arrival times, durations, and route details. Follow this Python tutorial to learn how to complete the task.
+[TalorData](https://talordata.com/?campaignid=hiy46bmdwF990Hqs&utm_source=Github29&utm_term=Github29) SERP API helps you retrieve structured Google Flights SERP data through a Python workflow for travel market research, route monitoring, fare intelligence, competitor analysis, AI applications, and travel intelligence. The workflow extracts key result fields, including flight prices, airlines, routes, and departure times, so you can use the data in travel dashboards, fare monitoring reports, AI agents, data pipelines, and automation workflows.
 
 - [TalorData Google Flights SERP](#talordata-google-flights-serp)
   - [Prerequisites](#prerequisites)
